@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+out/
+*.egg-info/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+# keep real exports out of the repo
+private_data/
+*.xlsx
