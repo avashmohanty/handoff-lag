@@ -1,1 +1,20 @@
-
+{
+  "active": [
+    "Triage",
+    "Design",
+    "Build",
+    "Risk Review",
+    "Test",
+    "Release"
+  ],
+  "wait": [
+    "Ready for Design",
+    "Ready for Build",
+    "Awaiting Risk Review",
+    "Ready for Test",
+    "Awaiting Release Window"
+  ],
+  "done": [
+    "Done"
+  ]
+}

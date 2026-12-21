@@ -1,0 +1,14 @@
+[
+  {
+    "from_team": "Design",
+    "to_team": "Build"
+  },
+  {
+    "from_team": "Build",
+    "to_team": "Risk & Compliance"
+  },
+  {
+    "from_team": "Test",
+    "to_team": "Release"
+  }
+]
